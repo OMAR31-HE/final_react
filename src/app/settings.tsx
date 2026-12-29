@@ -34,7 +34,7 @@ export default function SettingsScreen() {
         />
 
         <SectionTitle title="About" />
-        <MenuRow icon="info" title="Telegram UI clone" subtitle="University project, version 1.0.0" />
+        <MenuRow icon="info" title="Final" subtitle="University project, version 1.0.0" />
       </ScrollView>
     </View>
   );

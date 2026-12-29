@@ -1,4 +1,4 @@
-# Telegram UI Clone
+# Final
 
 A university final project: a UI prototype of Telegram for Android with 20
 connected screens. Built with React Native, Expo SDK 58, Expo Router and TypeScript.
